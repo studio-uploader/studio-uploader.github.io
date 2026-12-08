@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Uploader</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">Studio Uploader</a>
+  <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</header>
+<main>
+  <h1>A private upload tool for three independent YouTube channels</h1>
+  <p><span class="badge">Uses <b>YouTube</b> API Services</span></p>
+  <p>Studio Uploader is a small desktop script used only by the owner of the channels below. It uploads videos that we produce ourselves to our own channels, sets their title, description, tags, thumbnail, language and scheduled publish time, and declares altered or synthetic content where it applies.</p>
+  <p>It is not a public service. No one else can sign in, and it does not collect data from viewers or other YouTube users.</p>
+
+  <h2>Our channels</h2>
+  <ul class="channels">
+    <li><a href="https://www.youtube.com/@Patchwatch4Ever">Patchwatch</a><br>Weekly cybersecurity news, explained without the hype.</li>
+    <li><a href="https://www.youtube.com/@QuietCenturies4">Quiet Centuries</a><br>Calm, long-form history for falling asleep.</li>
+    <li><a href="https://www.youtube.com/@TheVarosCasebook">The Varos Casebook</a><br>An original illustrated audio-drama detective series.</li>
+  </ul>
+
+  <h2>How it uses YouTube</h2>
+  <ul>
+    <li>Signs in with Google (OAuth 2.0) once per channel, with the channel owner's consent.</li>
+    <li>Requests only two permissions: upload videos (<code>youtube.upload</code>) and read the signed-in channel's own name (<code>youtube.readonly</code>) to confirm the right channel was chosen.</li>
+    <li>Calls <code>videos.insert</code>, <code>thumbnails.set</code>, <code>channels.list</code> (mine) and <code>videos.list</code> (only for videos it just uploaded).</li>
+  </ul>
+  <p>By using this tool you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See our <a href="privacy.html">Privacy Policy</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+</main>
+<footer>
+  <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · Contact: <a href="mailto:patchwatch4ever@gmail.com">patchwatch4ever@gmail.com</a></p>
+  <p>Studio Uploader is not affiliated with, endorsed or sponsored by YouTube or Google.</p>
+</footer>
+</body>
+</html>
