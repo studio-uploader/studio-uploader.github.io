@@ -27,8 +27,8 @@
   <h2>How it uses YouTube</h2>
   <ul>
     <li>Signs in with Google (OAuth 2.0) once per channel, with the channel owner's consent.</li>
-    <li>Requests only two permissions: upload videos (<code>youtube.upload</code>) and read the signed-in channel's own name (<code>youtube.readonly</code>) to confirm the right channel was chosen.</li>
-    <li>Calls <code>videos.insert</code>, <code>thumbnails.set</code>, <code>channels.list</code> (mine) and <code>videos.list</code> (only for videos it just uploaded).</li>
+    <li>Requests three permissions: upload videos (<code>youtube.upload</code>), read the signed-in channel's own name (<code>youtube.readonly</code>) to confirm the right channel was chosen, and add caption files to our own videos (<code>youtube.force-ssl</code>).</li>
+    <li>Calls <code>videos.insert</code>, <code>thumbnails.set</code>, <code>captions.insert</code>, <code>captions.list</code>, <code>channels.list</code> (mine) and <code>videos.list</code> (only for videos it just uploaded).</li>
   </ul>
   <p>By using this tool you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See our <a href="privacy.html">Privacy Policy</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 </main>
